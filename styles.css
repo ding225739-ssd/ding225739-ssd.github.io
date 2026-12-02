@@ -42,3 +42,13 @@ h3{font-size:20px;font-weight:500;margin:22px 0 8px}.paper-list{list-style:none;
 @media(max-width:800px){.site{width:min(100% - 40px,740px)}.hero{grid-template-columns:1fr;gap:8px;padding:37px 0 33px}.focus{display:none}.content-grid{display:block;padding-top:31px}.sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px;padding-top:32px}.side-section{margin-bottom:15px}}
 @media(max-width:520px){body{font-size:14px}.site{width:calc(100% - 34px)}.topbar{min-height:auto;padding:16px 0;display:block}.brand{font-size:18px}.topbar nav{gap:15px;margin-top:10px}.topbar nav a{font-size:12px}h1{font-size:36px}h1 .hanzi{font-size:.48em}.position{font-size:15px}.hero{padding:29px 0}.profile-links{gap:12px 18px}.section-heading{display:block}.section-heading h2{font-size:26px}.scholar-more{display:block;margin-top:6px}.paper{grid-template-columns:1fr;gap:12px;padding:18px 0 22px}.thumb,.paper-no-figure{width:100%;height:auto;min-height:170px;max-height:230px;aspect-ratio:1.75}.paper h4{font-size:17px}.paper-summary{font-size:13px}.sidebar{display:block}.footer{display:block}.footer span{display:block;margin-bottom:3px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Genuine figures and one reverse-chronological publication list */
+.paper.text-only{display:block;padding-left:0;grid-template-columns:1fr}
+.paper.text-only .paper-info{max-width:100%}
+.paper-meta time{font-weight:750;color:var(--accent)}
+.paper-meta{letter-spacing:.045em}
+.paper.has-figure .thumb{width:188px;height:132px;background:#fff;overflow:hidden}
+.paper.has-figure .thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.chronological{margin-top:2px}
+@media(max-width:520px){.paper.has-figure .thumb{width:100%;height:185px}}

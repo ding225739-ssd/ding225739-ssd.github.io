@@ -1,22 +1,10 @@
-# Chenhao Ding — academic homepage 
+# Chenhao Ding — academic homepage (AAAI 2027 update)
 
-A minimal, static GitHub Pages website. `index.html` contains its complete CSS so the page maintains its layout even if external stylesheets are missing or cached.
+This build adds two **accepted first-author AAAI 2027** papers: FIRE and CSA, with authentic Figure 2 screenshots cropped from the supplied camera-ready PDFs. Both PDFs are included locally. Existing first-author and collaborative publication groups are retained, each in newest-first order.
 
-## Publish
-1. Unzip this archive.
-2. Upload **index.html**, **styles.css**, **.nojekyll**, **README.md**, and the **assets** folder directly to the `main` branch root of `ding225739-ssd/ding225739-ssd.github.io`.
-3. Go to **Settings → Pages → Deploy from a branch → main / (root)**.
-4. Wait for the latest `pages build and deployment` workflow to succeed, then hard-refresh the website.
+## Publish with GitHub Pages
+1. Unzip this archive and upload the *contents* (not the ZIP itself) to `ding225739-ssd/ding225739-ssd.github.io`, replacing existing files.
+2. Under Settings → Pages set `Deploy from a branch`, `main`, `/(root)` and save.
+3. Check Actions for a successful Pages deployment.
 
-## Paper images
-- `assets/rada-original.png` is cropped directly from the author's EMNLP 2026 poster.
-- `assets/soba-original.png` is the original Figure 1 from the author's SOBA manuscript.
-- R²A Figure 2 loads directly from the author's public arXiv HTML figure URL; SuLoRA's extracted paper diagram loads from a public figure archive.
-- Two collaborator paper figures load from Jizhou Han's public homepage. These are **external images**, not bundled in this ZIP. They require an internet connection. If remote images are blocked by the hosting provider, replace their `src` URLs in `index.html` with locally exported screenshots from the corresponding papers.
-- For the one collaboration paper without a verified original figure, the page uses a neutral "View original paper" text link instead of a made-up diagram.
-
-## CV
-The PDF/Word under `assets/` are the public one-page CV with R²A as an arXiv preprint, not identified as a CVPR submission.
-
-## Notes
-Do not upload the ZIP as a single file: upload its **contents**. Original paper figures have been kept as original material without stylistic redrawing.
+The CV (PDF and DOCX) is in `assets/`. No new GitHub Actions workflow is required. FIRE/CSA are labeled 'Accepted at AAAI 2027' and **not** 'published in proceedings.'
