@@ -46,7 +46,16 @@ h3{font-size:20px;font-weight:500;margin:22px 0 8px}.paper-list{list-style:none;
 .footer{border-top:1px solid var(--line);padding:25px 0 33px;display:flex;justify-content:space-between;gap:20px;color:#8b8b80;font-size:11px;margin-top:28px}
 @media(max-width:800px){.site{width:min(100% - 40px,740px)}.hero{grid-template-columns:1fr;gap:8px;padding:37px 0 33px}.focus{display:none}.content-grid{display:block;padding-top:31px}.sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px;padding-top:32px}.side-section{margin-bottom:15px}}
 @media(max-width:520px){body{font-size:14px}.site{width:calc(100% - 34px)}.topbar{min-height:auto;padding:16px 0;display:block}.brand{font-size:18px}.topbar nav{gap:15px;margin-top:10px}.topbar nav a{font-size:12px}h1{font-size:36px}h1 .hanzi{font-size:.48em}.position{font-size:15px}.hero{padding:29px 0}.profile-links{gap:12px 18px}.section-heading{display:block}.section-heading h2{font-size:26px}.scholar-more{display:block;margin-top:6px}.paper{grid-template-columns:1fr;gap:12px;padding:18px 0 22px}.thumb,.paper-no-figure{width:100%;height:auto;min-height:170px;max-height:230px;aspect-ratio:1.75}.paper h4{font-size:17px}.paper-summary{font-size:13px}.sidebar{display:block}.footer{display:block}.footer span{display:block;margin-bottom:3px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head>
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Profile photograph: preserve the original framing and avoid stretching. */
+.hero-side{min-width:0;width:215px;justify-self:end}
+.profile-photo{display:block;width:215px;height:auto;aspect-ratio:3/4;object-fit:contain;border:1px solid var(--line);border-radius:4px;background:#fff}
+.hero-side .focus{margin-top:16px;padding:0 0 0 14px}
+.hero-side .focus .micro{margin-bottom:8px}
+.hero-side .focus p{margin-bottom:5px}
+@media(max-width:800px){.hero-side{width:100%;justify-self:start;margin-top:12px}.profile-photo{width:174px;max-width:100%;margin:0 auto}.hero-side .focus{display:none}}
+@media(max-width:520px){.hero-side{margin-top:10px}.profile-photo{width:155px}}
+</style></head>
 <body><div class="site" id="top"><header class="topbar"><a class="brand" href="#top">Chenhao Ding</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#background">Background</a></nav></header>
 <main>
 <section class="hero" id="about"><div><p class="eyebrow">Vision-Language Models · Embodied AI</p><h1>Chenhao Ding <span class="hanzi" lang="zh-CN">丁晨浩</span></h1>
@@ -55,7 +64,7 @@ h3{font-size:20px;font-weight:500;margin:22px 0 8px}.paper-list{list-style:none;
 <p>My research focuses on <strong>vision-language models, vision-and-language navigation, and test-time adaptation</strong>. I am interested in building multimodal agents that learn from deployment feedback and generalize to unfamiliar environments.</p>
 <p>Previously, I earned my M.S. at <a href="https://en.xjtu.edu.cn/">Xi'an Jiaotong University</a>, advised by Prof. Yihong Gong, and my B.S. at <a href="https://en.xidian.edu.cn/">Xidian University</a>. My doctoral research is supported by <a href="https://spring-gx.adm.s.u-tokyo.ac.jp/en/">SPRING GX</a>.</p></div>
 <div class="profile-links"><a href="mailto:ding225739@g.ecc.u-tokyo.ac.jp">Email</a><a href="https://scholar.google.com/citations?user=ZEk7bysAAAAJ">Google Scholar</a><a href="assets/Chenhao_Ding_CV.pdf">CV (PDF)</a><a href="assets/Chenhao_Ding_CV.docx">CV (Word)</a><a href="https://www.nlab.ci.i.u-tokyo.ac.jp/">Lab</a></div></div>
-<div class="focus"><p class="micro">Research areas</p><p>Vision-Language Models</p><p>Embodied AI &amp; Navigation</p><p>Test-Time Adaptation</p><p>Continual Learning</p></div>
+<aside class="hero-side" aria-label="Profile photograph and research areas"><img class="profile-photo" src="assets/profile.jpg" alt="Portrait at Akihabara Station, Tokyo" width="720" height="960" decoding="async" /><div class="focus"><p class="micro">Research areas</p><p>Vision-Language Models</p><p>Embodied AI &amp; Navigation</p><p>Test-Time Adaptation</p><p>Continual Learning</p></div></aside>
 </section>
 <div class="content-grid"><section id="publications" class="publications"><div class="section-heading"><h2>Selected publications</h2><a class="scholar-more" href="https://scholar.google.com/citations?user=ZEk7bysAAAAJ">Full list on Google Scholar ↗</a></div>
 <h3>First-author papers</h3><ol class="paper-list">
