@@ -5,4 +5,4 @@
 2. Under Settings → Pages set `Deploy from a branch`, `main`, `/(root)` and save.
 3. Check Actions for a successful Pages deployment.
 
-The CV (PDF and DOCX) is in `assets/`. No new GitHub Actions workflow is required. FIRE/CSA are labeled 'Accepted at AAAI 2027' and **not** 'published in proceedings.'
+The CV (PDF and DOCX) is in `assets/`. No new GitHub Actions workflow is required.
